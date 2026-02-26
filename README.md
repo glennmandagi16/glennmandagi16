@@ -66,7 +66,7 @@ Saya percaya bahwa data yang diolah dengan baik dapat menghasilkan keputusan yan
 ## 📫 Kontak
 - GitHub: https://github.com/glennmandagi16
 - Email: s21710491@student.unklab.ac.id  
-- LinkedIn: https://linkedin.com/in/glenn-mandagi-aaa912689
+- LinkedIn: https://linkedin.com/in/glenn-mandagi-aaa916289
 
 ---
 
